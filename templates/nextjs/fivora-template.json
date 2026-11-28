@@ -60,12 +60,38 @@
         "type": "object",
         "label": "Flash Sale Countdown",
         "fields": [
-          { "key": "heading", "type": "text", "label": "Heading" },
-          { "key": "subtitle", "type": "text", "label": "Subtitle" },
-          { "key": "deadline", "type": "text", "label": "Sale end date and time (ISO)", "placeholder": "2026-12-01T23:59+05:30", "description": "Use YYYY-MM-DDTHH:MM with Z or a timezone offset. Example: 2026-12-01T23:59+05:30 (Sri Lanka time). Seconds are optional." },
-          { "key": "expiryMessage", "type": "textarea", "label": "Expiry message" },
-          { "key": "ctaLabel", "type": "text", "label": "CTA label" },
-          { "key": "ctaUrl", "type": "url", "label": "CTA URL" }
+          {
+            "key": "heading",
+            "type": "text",
+            "label": "Heading"
+          },
+          {
+            "key": "subtitle",
+            "type": "text",
+            "label": "Subtitle"
+          },
+          {
+            "key": "deadline",
+            "type": "text",
+            "label": "Sale end date and time (ISO)",
+            "placeholder": "2026-12-01T23:59+05:30",
+            "description": "Use YYYY-MM-DDTHH:MM with Z or a timezone offset. Example: 2026-12-01T23:59+05:30 (Sri Lanka time). Seconds are optional."
+          },
+          {
+            "key": "expiryMessage",
+            "type": "textarea",
+            "label": "Expiry message"
+          },
+          {
+            "key": "ctaLabel",
+            "type": "text",
+            "label": "CTA label"
+          },
+          {
+            "key": "ctaUrl",
+            "type": "url",
+            "label": "CTA URL"
+          }
         ]
       },
       {
@@ -612,11 +638,32 @@
             "minItems": 0,
             "maxItems": 12,
             "fields": [
-              { "key": "text", "type": "text", "label": "Text", "required": true },
-              { "key": "badge", "type": "text", "label": "Badge" },
-              { "key": "icon", "type": "text", "label": "Icon (text or emoji)" },
-              { "key": "linkLabel", "type": "text", "label": "Link label" },
-              { "key": "linkUrl", "type": "url", "label": "Link URL" }
+              {
+                "key": "text",
+                "type": "text",
+                "label": "Text",
+                "required": true
+              },
+              {
+                "key": "badge",
+                "type": "text",
+                "label": "Badge"
+              },
+              {
+                "key": "icon",
+                "type": "text",
+                "label": "Icon (text or emoji)"
+              },
+              {
+                "key": "linkLabel",
+                "type": "text",
+                "label": "Link label"
+              },
+              {
+                "key": "linkUrl",
+                "type": "url",
+                "label": "Link URL"
+              }
             ]
           }
         ]
